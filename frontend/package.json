@@ -65,7 +65,7 @@
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "^4.0.2",
     "@storybook/addon-essentials": "^8.0.0",
-    "@storybook/nextjs": "^8.0.0",
+    "@storybook/nextjs": "^11.0.5",
     "@storybook/react": "^8.0.0",
     "@tailwindcss/postcss": "^4.1.13",
     "@testing-library/dom": "^10.0.0",
