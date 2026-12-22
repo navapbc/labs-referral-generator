@@ -52,7 +52,7 @@ torch = {version = "2.9.1+cpu", source = "pytorch_cpu"}
 
 [tool.poetry.group.dev.dependencies]
 certifi = "^2025.8.3"
-black = "^23.9.1"
+black = ">=23.9.1,<27.0.0"
 isort = "^5.12.0"
 mypy = "^1.5.1"
 moto = {extras = ["s3"], version = "^4.0.2"}
